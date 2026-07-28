@@ -1,15 +1,16 @@
 # STATE.md — Project Memory
 
 > **Current Phase**: Phase 3: Perencanaan Anggaran & Approval Workflow (Bendahara & Gembala)
-> **Status**: Phase 2 verified & complete. Ready for Phase 3.
+> **Status**: Planning complete. Ready for execution (`/execute 3`).
 
 ## Executive Summary
-Phase 2 (Master Data Jemaat & Proposal Kegiatan) has been fully executed and verified. The Master Data Jemaat CRUD module with 16-digit NIK uniqueness validation & optional user account creation, Proposal Kegiatan submission with PDF/DOCX file upload (storage `uploads/proposals/`), automated local inbox notifications to Bendahara, and the Inbox viewer/reader module are active.
+Phase 3 planning is complete. Two execution plans (Plan 3.1 & Plan 3.2) have been generated covering draft budget input (CRUD), resubmit logic for rejected items, line-item approval workflow for Gembala with revision notes, and internal notification triggers via the `inbox` table.
 
 ## Last Session Summary
-Phase 2 executed successfully:
-- Plan 2.1: Master Data Jemaat Module (`index.php`, `tambah.php`, `edit.php`, `hapus.php`)
-- Plan 2.2: Proposal & Local Inbox Module (`proposal/index.php`, `proposal/tambah.php`, `inbox/index.php`, `inbox/baca.php`)
+Phase 3 planned:
+- Plan 3.1: Modul Input Draft Anggaran Tahunan oleh Bendahara (`index.php`, `tambah.php`, `edit.php`, `hapus.php`) [Wave 1]
+- Plan 3.2: Workflow Approval Anggaran oleh Gembala & Notifikasi Response (`approval.php`, `index.php`) [Wave 2]
 
 ## Next Steps
-1. Discuss Phase 3 using `/discuss-phase 3` or plan Phase 3 using `/plan 3`.
+1. Execute Phase 3 using `/execute 3`.
+

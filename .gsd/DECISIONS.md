@@ -31,3 +31,15 @@
 - **Master Data Jemaat**: Full CRUD module for Sekretaris with search, pagination, and strict 16-digit NIK uniqueness validation. Account creation during Jemaat insertion is optional via checkbox.
 - **Proposal Kegiatan**: Proposal creation & file upload module for Sekretaris. Supports PDF, DOC, and DOCX files up to 5MB, stored in `uploads/proposals/`.
 - **Inbox & Notifications**: Submitting a proposal automatically creates an unread notification record in `inbox` for `role_target = 'Bendahara'`. Built dedicated inbox viewer in `modules/inbox/index.php`.
+
+## Phase 3 Decisions
+- **Date**: 2026-07-28
+
+### Scope & Approach
+- **Implementation Approach**: Option A (Line-Item Approval). Each budget item (pos anggaran) is evaluated individually by Gembala (`Approved` / `Rejected`).
+- **Revisi & Resubmit Draft**: When an item is `Rejected` with revision notes by Gembala, Bendahara can update the budget item details and resubmit (status resets to `Pending`).
+- **Inbox Notifications Integration**:
+  - Submitting/Resubmitting a draft budget item generates an unread notification in `inbox` targeted to `role_target = 'Gembala'`.
+  - Approval or rejection by Gembala triggers an unread notification in `inbox` targeted to the creator (`user_id_target`) or `role_target = 'Bendahara'`.
+- **Budget Item Attributes**: Fields include `tahun`, `nama_pos`, `jumlah_anggaran` (decimal 15,2), `keterangan`, `status_approval` (`Pending`/`Approved`/`Rejected`), `catatan_revisi`, `created_by`, and `approved_by`.
+
