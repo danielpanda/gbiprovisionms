@@ -23,3 +23,11 @@
 - **Page-Based Routing (Option A)**: Adopt explicit file-based page routing (`auth/login.php`, `auth/register.php`, `modules/dashboard/index.php`) for maximum reliability on InfinityFree hosting.
 - **UI Base Architecture**: Build reusable layout templates in `includes/header.php`, `includes/footer.php`, and `includes/sidebar.php` powered by Bootstrap 5 & custom CSS.
 - **Security Standards**: Use `PDO` prepared statements and `password_hash()` (BCRYPT) for user authentication & session guards.
+
+## Phase 2 Decisions
+- **Date**: 2026-07-28
+
+### Scope & Features
+- **Master Data Jemaat**: Full CRUD module for Sekretaris with search, pagination, and strict 16-digit NIK uniqueness validation. Account creation during Jemaat insertion is optional via checkbox.
+- **Proposal Kegiatan**: Proposal creation & file upload module for Sekretaris. Supports PDF, DOC, and DOCX files up to 5MB, stored in `uploads/proposals/`.
+- **Inbox & Notifications**: Submitting a proposal automatically creates an unread notification record in `inbox` for `role_target = 'Bendahara'`. Built dedicated inbox viewer in `modules/inbox/index.php`.
