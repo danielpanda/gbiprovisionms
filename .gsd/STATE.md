@@ -1,16 +1,15 @@
 # STATE.md — Project Memory
 
-> **Current Phase**: Phase 2: Master Data Jemaat & Proposal Kegiatan (Sekretaris)
-> **Status**: Planning complete. Ready for execution.
+> **Current Phase**: Phase 3: Perencanaan Anggaran & Approval Workflow (Bendahara & Gembala)
+> **Status**: Phase 2 verified & complete. Ready for Phase 3.
 
 ## Executive Summary
-GBI Provision MS Phase 2 execution plans are created across 2 plans in 2 waves:
-- **Plan 2.1**: Master Data Jemaat Module (CRUD Jemaat, validasi NIK unik 16 digit, pencarian, & checkbox akun login user opsional).
-- **Plan 2.2**: Proposal Kegiatan, Upload Document & Local Inbox Module (Pengajuan proposal kegiatan, upload berkas PDF/DOCX maks 5MB, pemicu notifikasi otomatis ke Bendahara, & viewer Notifikasi Inbox).
+Phase 2 (Master Data Jemaat & Proposal Kegiatan) has been fully executed and verified. The Master Data Jemaat CRUD module with 16-digit NIK uniqueness validation & optional user account creation, Proposal Kegiatan submission with PDF/DOCX file upload (storage `uploads/proposals/`), automated local inbox notifications to Bendahara, and the Inbox viewer/reader module are active.
 
-## Current Context
-- Phase 1 verified & completed.
-- Phase 2 plans created in `.gsd/phases/2/1-PLAN.md` and `.gsd/phases/2/2-PLAN.md`.
+## Last Session Summary
+Phase 2 executed successfully:
+- Plan 2.1: Master Data Jemaat Module (`index.php`, `tambah.php`, `edit.php`, `hapus.php`)
+- Plan 2.2: Proposal & Local Inbox Module (`proposal/index.php`, `proposal/tambah.php`, `inbox/index.php`, `inbox/baca.php`)
 
 ## Next Steps
-1. Execute Phase 2 plans using `/execute 2`.
+1. Discuss Phase 3 using `/discuss-phase 3` or plan Phase 3 using `/plan 3`.

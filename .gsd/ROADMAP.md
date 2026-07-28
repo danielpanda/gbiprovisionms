@@ -1,15 +1,15 @@
 # ROADMAP.md
 
-> **Current Phase**: Phase 2: Master Data Jemaat & Proposal Kegiatan (Sekretaris)
+> **Current Phase**: Phase 3: Perencanaan Anggaran & Approval Workflow (Bendahara & Gembala)
 > **Milestone**: v1.0
 
 ## Must-Haves (from SPEC)
 - [x] System Authentication & Role-Based Access Control (Gembala, Bendahara, Sekretaris, Jemaat)
-- [ ] Master Data Jemaat dengan validasi unik NIK
+- [x] Master Data Jemaat dengan validasi unik NIK
 - [ ] Budget Planning & Approval Workflow (Gembala > Threshold)
 - [ ] Transaksi Kas Masuk/Keluar + Upload Bukti + Jurnal Umum & Buku Besar
-- [ ] Pengajuan Proposal Kegiatan oleh Sekretaris
-- [ ] System Notifikasi Inbox Lokal (`table inbox`)
+- [x] Pengajuan Proposal Kegiatan oleh Sekretaris
+- [x] System Notifikasi Inbox Lokal (`table inbox`)
 - [ ] Public Dashboard Transparansi Kas & Executive Dashboard
 - [ ] Fitur Feedback Pelayanan Keuangan
 
@@ -21,7 +21,7 @@
 **Requirements**: REQ-01
 
 ### Phase 2: Master Data Jemaat & Proposal Kegiatan (Sekretaris)
-**Status**: ⬜ Not Started  
+**Status**: ✅ Complete  
 **Objective**: Mengimplementasikan fitur CRUD data jemaat dengan validasi NIK unik dan fitur pengajuan proposal kegiatan beserta pengunggahan dokumen administrasi.  
 **Requirements**: REQ-02, REQ-07, REQ-10
 
