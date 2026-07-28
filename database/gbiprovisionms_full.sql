@@ -123,10 +123,10 @@ CREATE TABLE IF NOT EXISTS jurnal (
 
 -- INITIAL SEEDER DATA
 INSERT INTO users (id, username, password, role) VALUES
-(1, 'gembala', '$2y$10$4uB2Z3kX4lY5mN6oP7qR8uS9tU0vW1xY2zA3bC4dE5fG6hI7jK8lM', 'Gembala'),
-(2, 'bendahara', '$2y$10$4uB2Z3kX4lY5mN6oP7qR8uS9tU0vW1xY2zA3bC4dE5fG6hI7jK8lM', 'Bendahara'),
-(3, 'sekretaris', '$2y$10$4uB2Z3kX4lY5mN6oP7qR8uS9tU0vW1xY2zA3bC4dE5fG6hI7jK8lM', 'Sekretaris'),
-(4, 'jemaat1', '$2y$10$4uB2Z3kX4lY5mN6oP7qR8uS9tU0vW1xY2zA3bC4dE5fG6hI7jK8lM', 'Jemaat');
+(1, 'gembala', '$2y$10$8juYL8cWJLZS72f3MvNxIOFoIy9f5l4Mf5y5nvbSX1WvkznDNLy5K', 'Gembala'),
+(2, 'bendahara', '$2y$10$8juYL8cWJLZS72f3MvNxIOFoIy9f5l4Mf5y5nvbSX1WvkznDNLy5K', 'Bendahara'),
+(3, 'sekretaris', '$2y$10$8juYL8cWJLZS72f3MvNxIOFoIy9f5l4Mf5y5nvbSX1WvkznDNLy5K', 'Sekretaris'),
+(4, 'jemaat1', '$2y$10$8juYL8cWJLZS72f3MvNxIOFoIy9f5l4Mf5y5nvbSX1WvkznDNLy5K', 'Jemaat');
 
 INSERT INTO jemaat (id, nik, nama_lengkap, no_telepon, alamat, status_jemaat, user_id) VALUES
 (1, '3171012345670001', 'Budi Santoso', '081234567890', 'Jl. Merdeka No. 10, Jakarta', 'Aktif', 4);
