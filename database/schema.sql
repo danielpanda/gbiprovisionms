@@ -80,7 +80,11 @@ CREATE TABLE IF NOT EXISTS feedback (
     isi_masukan TEXT NOT NULL,
     tanggal DATETIME DEFAULT CURRENT_TIMESTAMP,
     status_tanggapan VARCHAR(50) DEFAULT 'Pending',
-    FOREIGN KEY (jemaat_id) REFERENCES jemaat(id) ON DELETE SET NULL
+    tanggapan_internal TEXT NULL,
+    responded_by INT NULL,
+    responded_at DATETIME NULL,
+    FOREIGN KEY (jemaat_id) REFERENCES jemaat(id) ON DELETE SET NULL,
+    FOREIGN KEY (responded_by) REFERENCES users(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS jurnal (

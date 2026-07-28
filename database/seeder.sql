@@ -15,3 +15,8 @@ ON DUPLICATE KEY UPDATE nik=VALUES(nik);
 
 INSERT INTO inbox (user_id_target, role_target, judul, pesan, link_referensi, is_read) VALUES
 (NULL, 'Gembala', 'Selamat Datang di GBI Provision MS', 'Sistem Manajemen Kas Gereja siap digunakan.', NULL, 0);
+
+INSERT INTO feedback (id, jemaat_id, isi_masukan, tanggal, status_tanggapan, tanggapan_internal, responded_by, responded_at) VALUES
+(1, 1, 'Mohon rincian penggunaan dana diakonia sosial bulanan dapat dipublikasikan di papan pengumuman gereja.', NOW(), 'Responded', 'Terima kasih Budi. Rincian dana diakonia kini sudah dapat dilihat secara real-time pada menu Transparansi Kas Jemaat.', 2, NOW()),
+(2, 1, 'Apakah jemaat bisa menyalurkan persembahan kasih pembangunan melalui transfer bank terpisah?', NOW(), 'Pending', NULL, NULL, NULL)
+ON DUPLICATE KEY UPDATE status_tanggapan=VALUES(status_tanggapan);

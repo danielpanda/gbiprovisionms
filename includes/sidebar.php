@@ -31,7 +31,13 @@ $page = $_SERVER['PHP_SELF'];
                 <a href="<?= BASE_URL ?>modules/anggaran/index.php"><i class="fa-solid fa-file-signature me-2"></i>Peninjauan Anggaran</a>
             </li>
             <li class="<?= (strpos($page, 'transaksi') !== false) ? 'active' : '' ?>">
-                <a href="<?= BASE_URL ?>modules/transaksi/index.php"><i class="fa-solid fa-money-bill-wave me-2"></i>Laporan Kas Real-time</a>
+                <a href="<?= BASE_URL ?>modules/transaksi/index.php"><i class="fa-solid fa-money-bill-wave me-2"></i>Transaksi Kas</a>
+            </li>
+            <li class="<?= (strpos($page, 'jurnal') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/jurnal/index.php"><i class="fa-solid fa-book-journal-whills me-2"></i>Jurnal Umum</a>
+            </li>
+            <li class="<?= (strpos($page, 'buku_besar') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/buku_besar/index.php"><i class="fa-solid fa-book me-2"></i>Buku Besar</a>
             </li>
             <li class="<?= (strpos($page, 'feedback') !== false) ? 'active' : '' ?>">
                 <a href="<?= BASE_URL ?>modules/feedback/index.php"><i class="fa-solid fa-comments me-2"></i>Masukan Pelayanan</a>
@@ -43,8 +49,17 @@ $page = $_SERVER['PHP_SELF'];
             <li class="<?= (strpos($page, 'transaksi') !== false) ? 'active' : '' ?>">
                 <a href="<?= BASE_URL ?>modules/transaksi/index.php"><i class="fa-solid fa-cash-register me-2"></i>Input Transaksi Kas</a>
             </li>
+            <li class="<?= (strpos($page, 'jurnal') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/jurnal/index.php"><i class="fa-solid fa-book-journal-whills me-2"></i>Jurnal Umum</a>
+            </li>
+            <li class="<?= (strpos($page, 'buku_besar') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/buku_besar/index.php"><i class="fa-solid fa-book me-2"></i>Buku Besar</a>
+            </li>
             <li class="<?= (strpos($page, 'proposal') !== false) ? 'active' : '' ?>">
                 <a href="<?= BASE_URL ?>modules/proposal/index.php"><i class="fa-solid fa-folder-open me-2"></i>Proposal Kegiatan</a>
+            </li>
+            <li class="<?= (strpos($page, 'feedback') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/feedback/index.php"><i class="fa-solid fa-comments me-2"></i>Feedback Pelayanan</a>
             </li>
         <?php elseif ($role === 'Sekretaris'): ?>
             <li class="<?= (strpos($page, 'jemaat') !== false) ? 'active' : '' ?>">
@@ -53,12 +68,15 @@ $page = $_SERVER['PHP_SELF'];
             <li class="<?= (strpos($page, 'proposal') !== false) ? 'active' : '' ?>">
                 <a href="<?= BASE_URL ?>modules/proposal/index.php"><i class="fa-solid fa-file-lines me-2"></i>Proposal Kegiatan</a>
             </li>
+            <li class="<?= (strpos($page, 'feedback') !== false) ? 'active' : '' ?>">
+                <a href="<?= BASE_URL ?>modules/feedback/index.php"><i class="fa-solid fa-comments me-2"></i>Feedback Pelayanan</a>
+            </li>
         <?php elseif ($role === 'Jemaat'): ?>
             <li class="<?= (strpos($page, 'transparansi') !== false) ? 'active' : '' ?>">
                 <a href="<?= BASE_URL ?>modules/dashboard/transparansi.php"><i class="fa-solid fa-eye me-2"></i>Transparansi Kas</a>
             </li>
             <li class="<?= (strpos($page, 'feedback') !== false) ? 'active' : '' ?>">
-                <a href="<?= BASE_URL ?>modules/feedback/index.php"><i class="fa-solid fa-comment-dots me-2"></i>Kirim Masukan</a>
+                <a href="<?= BASE_URL ?>modules/feedback/index.php"><i class="fa-solid fa-comment-dots me-2"></i>Feedback Pelayanan</a>
             </li>
         <?php endif; ?>
 
