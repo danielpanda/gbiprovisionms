@@ -4,7 +4,7 @@
 
 | ID | Requirement | Source | Status |
 |----|-------------|--------|--------|
-| REQ-01 | Autentikasi multi-role (Gembala, Bendahara, Sekretaris, Jemaat) dan registrasi mandiri Jemaat | SPEC Goal 1 | Pending |
+| REQ-01 | Autentikasi multi-role (Gembala, Bendahara, Sekretaris, Jemaat) dan registrasi mandiri Jemaat | SPEC Goal 1 | Complete (Phase 1) |
 | REQ-02 | Manajemen Master Data Jemaat oleh Sekretaris dengan validasi unisitas NIK | SPEC Goal 1 & 4 | Pending |
 | REQ-03 | Pengajuan Draft Anggaran Tahunan oleh Bendahara | SPEC Goal 2 | Pending |
 | REQ-04 | Workflow Approval/Penolakan Anggaran oleh Gembala dengan Catatan Revisi | SPEC Goal 2 | Pending |

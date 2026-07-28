@@ -1,10 +1,10 @@
 # ROADMAP.md
 
-> **Current Phase**: Not started
+> **Current Phase**: Phase 2: Master Data Jemaat & Proposal Kegiatan (Sekretaris)
 > **Milestone**: v1.0
 
 ## Must-Haves (from SPEC)
-- [ ] System Authentication & Role-Based Access Control (Gembala, Bendahara, Sekretaris, Jemaat)
+- [x] System Authentication & Role-Based Access Control (Gembala, Bendahara, Sekretaris, Jemaat)
 - [ ] Master Data Jemaat dengan validasi unik NIK
 - [ ] Budget Planning & Approval Workflow (Gembala > Threshold)
 - [ ] Transaksi Kas Masuk/Keluar + Upload Bukti + Jurnal Umum & Buku Besar
@@ -16,7 +16,7 @@
 ## Phases
 
 ### Phase 1: Foundation, Schema Database & System Auth
-**Status**: ⬜ Not Started  
+**Status**: ✅ Complete  
 **Objective**: Menyiapkan struktur arsitektur dasar PHP Native, skema database MySQL lengkap, koneksi PDO/DB, utilitas session & helper, serta modul login multi-role & registrasi mandiri Jemaat.  
 **Requirements**: REQ-01
 
