@@ -11,3 +11,15 @@
 - **Context**: Need to inform roles about pending approvals, proposals, and feedback without external SMS/WhatsApp/Email paid gateway.
 - **Decision**: Implement local notification table `inbox` in MySQL with `user_id`, `message`, `type`, `is_read`, and `created_at`.
 - **Rationale**: Cost-effective, robust, and works natively across all hosting environments.
+
+## Phase 1 Decisions
+- **Date**: 2026-07-28
+
+### Scope
+- Construct complete DDL SQL schema in `database/schema.sql` covering all 8 system tables (`users`, `jemaat`, `anggaran`, `transaksi`, `proposal_kegiatan`, `inbox`, `feedback`, `jurnal`).
+- Provide `database/seeder.sql` containing default test accounts for all 4 roles (Gembala, Bendahara, Sekretaris, Jemaat).
+
+### Implementation Approach
+- **Page-Based Routing (Option A)**: Adopt explicit file-based page routing (`auth/login.php`, `auth/register.php`, `modules/dashboard/index.php`) for maximum reliability on InfinityFree hosting.
+- **UI Base Architecture**: Build reusable layout templates in `includes/header.php`, `includes/footer.php`, and `includes/sidebar.php` powered by Bootstrap 5 & custom CSS.
+- **Security Standards**: Use `PDO` prepared statements and `password_hash()` (BCRYPT) for user authentication & session guards.
