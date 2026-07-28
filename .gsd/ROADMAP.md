@@ -1,12 +1,12 @@
 # ROADMAP.md
 
-> **Current Phase**: Phase 3: Perencanaan Anggaran & Approval Workflow (Bendahara & Gembala)
+> **Current Phase**: Phase 4: Transaksi Kas, Upload Bukti, Jurnal & Buku Besar (Bendahara)
 > **Milestone**: v1.0
 
 ## Must-Haves (from SPEC)
 - [x] System Authentication & Role-Based Access Control (Gembala, Bendahara, Sekretaris, Jemaat)
 - [x] Master Data Jemaat dengan validasi unik NIK
-- [ ] Budget Planning & Approval Workflow (Gembala > Threshold)
+- [x] Budget Planning & Approval Workflow (Gembala > Threshold)
 - [ ] Transaksi Kas Masuk/Keluar + Upload Bukti + Jurnal Umum & Buku Besar
 - [x] Pengajuan Proposal Kegiatan oleh Sekretaris
 - [x] System Notifikasi Inbox Lokal (`table inbox`)
@@ -26,7 +26,7 @@
 **Requirements**: REQ-02, REQ-07, REQ-10
 
 ### Phase 3: Perencanaan Anggaran & Approval Workflow (Bendahara & Gembala)
-**Status**: ⬜ Not Started  
+**Status**: ✅ Complete  
 **Objective**: Membangun modul input draft anggaran tahunan oleh Bendahara dan peninjauan/approval pengajuan dana oleh Gembala (*Approved/Rejected* + catatan revisi).  
 **Requirements**: REQ-03, REQ-04, REQ-10
 
