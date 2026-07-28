@@ -43,3 +43,34 @@
   - Approval or rejection by Gembala triggers an unread notification in `inbox` targeted to the creator (`user_id_target`) or `role_target = 'Bendahara'`.
 - **Budget Item Attributes**: Fields include `tahun`, `nama_pos`, `jumlah_anggaran` (decimal 15,2), `keterangan`, `status_approval` (`Pending`/`Approved`/`Rejected`), `catatan_revisi`, `created_by`, and `approved_by`.
 
+## Phase 4 Decisions
+- **Date**: 2026-07-28
+
+### Scope & Approach
+- **Implementation Approach**: Option A (Semi-Automatic Double Entry). Setiap kali Bendahara mencatat transaksi Kas Masuk atau Kas Keluar:
+  - System otomatis meng-generate 2 pasang entri di tabel `jurnal` (Debet & Kredit) secara atomic/transactional.
+  - *Kas Masuk*: Debet `Kas` (101), Kredit `[Kategori Akun]` (misal: Persembahan, Perpuluhan, Donasi).
+  - *Kas Keluar*: Debet `[Kategori Akun]` (misal: Operasional, Maintenance), Kredit `Kas` (101).
+- **Upload Bukti Transaksi**: Mendukung pengunggahan bukti transfer/nota fisik (JPG, PNG, PDF max 2MB) disimpa di `uploads/bukti_transaksi/` dengan penamaan teramanilisasi (`bukti_{timestamp}_{uniqid}.ext`).
+- **Buku Besar & Saldo Kas**:
+  - Real-time kas balance dihitung dinamis dari total Kas Masuk - Kas Keluar.
+  - Modul Buku Besar menyediakan filter berdasarkan nama akun dan rentang tanggal dengan kalkulasi *running balance* (saldo berjalan).
+- **Inbox Notifications**: Pencatatan transaksi signifikan secara otomatis mengirim notifikasi transparansi ke `inbox` internal untuk Gembala/role terkait.
+
+## Phase 5 Decisions
+- **Date**: 2026-07-28
+
+### Scope & Approach
+- **Executive Dashboard (Gembala & Bendahara)**:
+  - **Visualisasi Chart.js + Stat-Cards**: Menampilkan grafik tren bulanan pemasukan vs pengeluaran (Bar Chart) dan komposisi kategori akun (Pie/Doughnut Chart) menggunakan Chart.js CDN.
+  - **Stat-Cards & Filter**: Menampilkan Ringkasan Saldo Kas Real-time, Total Pemasukan, Total Pengeluaran, serta Filter Periode (Bulan/Tahun & Rentang Tanggal).
+- **Public Dashboard Transparansi (Jemaat)**:
+  - **Aksesibilitas**: Diperuntukkan khusus bagi user dengan role `Jemaat` yang sudah login.
+  - **Visualisasi Agregat**: Menyajikan grafik & ringkasan saldo kas, total pemasukan per kategori persembahan, dan total pengeluaran per kategori pelayanan secara transparan tanpa membuka rincian identitas jemaat individual.
+- **Feedback & Tanggapan Pelayanan Keuangan**:
+  - **Form & Kolom Balasan**: Jemaat & Gembala dapat mengirimkan ulasan/feedback. Bendahara/Gembala dapat memberikan balasan/tanggapan internal (*response*) pada feedback tersebut.
+  - **Status Feedback**: Status feedback mencakup `Pending`, `Responded`, dan `Archived`.
+  - **Notifikasi Inbox**: Pengiriman feedback atau tanggapan baru otomatis memicu pencatatan notifikasi di tabel `inbox`.
+- **Integration Polish & Deployment**:
+  - Penyelarasan UI Bootstrap 5 di seluruh modul.
+  - Penyiapan DDL Dump SQL lengkap (`database/gbiprovisionms_full.sql`) dan panduan deployment InfinityFree (`README.md`).
