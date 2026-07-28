@@ -1,17 +1,17 @@
 # ROADMAP.md
 
-> **Current Phase**: Phase 4: Transaksi Kas, Upload Bukti, Jurnal & Buku Besar (Bendahara)
-> **Milestone**: v1.0
+> **Current Phase**: Phase 5: Dashboard Executive, Transparansi Kas Jemaat, Feedback & Integration Polish (Completed)
+> **Milestone**: v1.0 🎉 (Milestone Complete)
 
 ## Must-Haves (from SPEC)
 - [x] System Authentication & Role-Based Access Control (Gembala, Bendahara, Sekretaris, Jemaat)
 - [x] Master Data Jemaat dengan validasi unik NIK
 - [x] Budget Planning & Approval Workflow (Gembala > Threshold)
-- [ ] Transaksi Kas Masuk/Keluar + Upload Bukti + Jurnal Umum & Buku Besar
+- [x] Transaksi Kas Masuk/Keluar + Upload Bukti + Jurnal Umum & Buku Besar
 - [x] Pengajuan Proposal Kegiatan oleh Sekretaris
 - [x] System Notifikasi Inbox Lokal (`table inbox`)
-- [ ] Public Dashboard Transparansi Kas & Executive Dashboard
-- [ ] Fitur Feedback Pelayanan Keuangan
+- [x] Public Dashboard Transparansi Kas & Executive Dashboard
+- [x] Fitur Feedback Pelayanan Keuangan
 
 ## Phases
 
@@ -31,11 +31,11 @@
 **Requirements**: REQ-03, REQ-04, REQ-10
 
 ### Phase 4: Transaksi Kas, Upload Bukti, Jurnal & Buku Besar (Bendahara)
-**Status**: ⬜ Not Started  
+**Status**: ✅ Complete  
 **Objective**: Mengimplementasikan pencatatan transaksi kas masuk & keluar, upload bukti fisik/transfer, pembaruan jurnal umum, buku besar, serta kalkulasi saldo kas real-time.  
 **Requirements**: REQ-05, REQ-06, REQ-10
 
 ### Phase 5: Dashboard Executive, Transparansi Kas Jemaat, Feedback & Integration Polish
-**Status**: ⬜ Not Started  
+**Status**: ✅ Complete  
 **Objective**: Membangun Executive Dashboard (tren & filter kas) untuk Gembala/Bendahara, Public Dashboard transparansi untuk Jemaat, sistem feedback, serta penyelarasan UI Bootstrap 5 & kesiapan deploy InfinityFree.  
 **Requirements**: REQ-08, REQ-09, REQ-11
